@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //Hàm kiểm tra số chẵn
+        //B1 : Định nghĩa hàm
+        const a = 5; // a là biến toàn cục (vì nó nằm ngoài hàm)
+        function laSoChan(n){
+            let b = 10; // b là biến cục bộ ( vì nó nằm trong hàm)
+            if(n%2==0){
+                console.log(`${n} la so chẵn`);
+            }
+            else{
+                console.log(`${n} la so lẻ`);
+            }
+        }
+        //B2 : Gọi hàm
+        laSoChan(6);
+    </script>
+</body>
+</html>

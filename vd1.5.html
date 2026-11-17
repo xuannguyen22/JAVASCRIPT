@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //b1 . Định nghĩa hàm tính lương: Công thức =  ngày công * hệ số lương* lương cơ bản
+      function tinhLuong(chucVu, ngaayCong) {
+        const luongCoBan = 1000000; // Biến cục bộ
+        const heSo = {
+          staff: 1,
+          senior: 2,
+          manager: 3,
+        };
+        let tienLuong = heSo[chucVu] * ngaayCong * luongCoBan;
+        console.log("Tien luong la: " + tienLuong);
+      }
+      //b2 . Gọi hàm
+      tinhLuong("staff", 26);
+      tinhLuong("senior", 26);
+      tinhLuong("manager", 26);
+    </script>
+  </body>
+</html>

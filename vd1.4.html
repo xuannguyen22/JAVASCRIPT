@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //b1 . Định nghĩa hàm tính tiền điện
+        function tinhTienDien(kwh){
+            if(kwh>=50){
+                tien = kwh*2000;
+                console.log(`tien dien la ${tien}`);
+            }
+            else if (kwh<=100){
+                tien = 50 % 2000 + (kwh-50)*2000;
+                console.log('Tien dien la: '+tien);
+            }
+            else {
+                tien = 50*2000 +50*2500+(kwh-100)*3000;
+                console.log('Tien dien la: '+tien)
+            }
+        }
+        //b2 . Goi hàm
+    </script>
+</body>
+</html>
